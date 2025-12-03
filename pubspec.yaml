@@ -1,0 +1,55 @@
+name: atpt
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.2
+  provider: ^6.1.5+1
+  flutter_otp_text_field: ^1.5.1+1
+  calendar_date_picker2: ^2.0.1
+  flutter_intl_phone_field: ^0.0.7
+  flutter_screenutil: ^5.9.3
+  step_progress_indicator: ^1.0.2
+  dots_indicator: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/atpt_logoo.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/profile.png
+    - assets/images/add.png
+    - assets/images/map.png
+    - assets/images/hoii.png
+    - assets/images/donee.gif
+    - assets/images/hii.gif
+    - assets/images/recom_1.png
+    - assets/images/recom_2.png
+    - assets/images/pattern.png
+    - assets/images/sheet.png
+    - assets/images/online_food_order.png
+    - assets/images/food_delievery.gif
+    - assets/images/delievery_boy.gif
+    - assets/images/atpt_logo.png
+    - assets/images/pro.png
+    - assets/images/gold_package.jpg
+    - assets/images/avatar.png
+    - assets/images/rajma.jpg
+    - assets/images/silverveg.jpg
+    - assets/images/nonnveg.jpg
